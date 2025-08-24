@@ -3,8 +3,8 @@ import { TanStackRouterDevtools } from '@tanstack/react-router-devtools';
 
 export const Route = createRootRoute({
   component: () => (
-    <div className="h-screen w-screen flex flex-col">
-      <div className="p-2 flex gap-2">
+    <div className="flex h-screen w-screen flex-col">
+      <div className="flex gap-2 p-2">
         <Link to="/" className="[&.active]:font-bold">
           Home
         </Link>{' '}
@@ -13,7 +13,7 @@ export const Route = createRootRoute({
         </Link>
       </div>
       <hr />
-      <div className="flex-1 flex">
+      <div className="flex flex-1">
         <Outlet />
       </div>
       <TanStackRouterDevtools />

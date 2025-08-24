@@ -39,16 +39,16 @@ function App() {
   }
 
   return (
-    <div className="flex-1 flex bg-gray-50 text-gray-900">
-      <aside className="hidden md:flex w-64 flex-col border-r bg-white">
-        <div className="px-4 py-3 border-b">
+    <div className="flex flex-1 bg-gray-50 text-gray-900">
+      <aside className="hidden w-64 flex-col border-r bg-white md:flex">
+        <div className="border-b px-4 py-3">
           <h1 className="text-lg font-semibold">AI Chat</h1>
         </div>
-        <div className="p-4 space-y-2 overflow-auto">
+        <div className="space-y-2 overflow-auto p-4">
           <button className="w-full rounded-md border px-3 py-2 text-left hover:bg-gray-50">
             New chat
           </button>
-          <div className="text-xs uppercase text-gray-500 pt-2">Recent</div>
+          <div className="pt-2 text-xs text-gray-500 uppercase">Recent</div>
           <ul className="space-y-1">
             <li>
               <button className="w-full truncate rounded px-3 py-2 text-left hover:bg-gray-50">
@@ -57,16 +57,16 @@ function App() {
             </li>
           </ul>
         </div>
-        <div className="mt-auto p-4 border-t">
+        <div className="mt-auto border-t p-4">
           <div className="text-sm text-gray-600">
             Signed in as <span className="font-medium">you</span>
           </div>
         </div>
       </aside>
 
-      <main className="flex-1 flex flex-col">
-        <header className="sticky top-0 bg-white border-b px-4 py-3 flex items-center gap-2">
-          <div className="size-8 rounded bg-sky-100 text-sky-700 grid place-items-center font-semibold">
+      <main className="flex flex-1 flex-col">
+        <header className="sticky top-0 flex items-center gap-2 border-b bg-white px-4 py-3">
+          <div className="grid size-8 place-items-center rounded bg-sky-100 font-semibold text-sky-700">
             AI
           </div>
           <div className="font-medium">New chat</div>
@@ -91,10 +91,10 @@ function App() {
                 }`}
               >
                 <div
-                  className={`rounded-2xl px-4 py-2 max-w-[80%] shadow ${
+                  className={`max-w-[80%] rounded-2xl px-4 py-2 shadow ${
                     m.role === 'user'
                       ? 'bg-sky-600 text-white'
-                      : 'bg-white border text-gray-900'
+                      : 'border bg-white text-gray-900'
                   }`}
                 >
                   {m.content}
@@ -113,11 +113,11 @@ function App() {
                 onChange={(e) => setInput(e.target.value)}
                 rows={1}
                 placeholder="Type a message..."
-                className="flex-1 resize-none rounded-md border px-3 py-2 shadow-sm focus:outline-none focus:ring-2 focus:ring-sky-500"
+                className="flex-1 resize-none rounded-md border px-3 py-2 shadow-sm focus:ring-2 focus:ring-sky-500 focus:outline-none"
               />
               <button
                 type="submit"
-                className="rounded-md bg-sky-600 px-4 py-2 text-white font-medium hover:bg-sky-700 disabled:opacity-50"
+                className="rounded-md bg-sky-600 px-4 py-2 font-medium text-white hover:bg-sky-700 disabled:opacity-50"
                 disabled={!input.trim()}
               >
                 Send

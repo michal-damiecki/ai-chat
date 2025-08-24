@@ -1,8 +1,8 @@
+import { RouterProvider, createRouter } from '@tanstack/react-router';
 import { StrictMode } from 'react';
 import ReactDOM from 'react-dom/client';
-import { RouterProvider, createRouter } from '@tanstack/react-router';
-import './index.css';
 
+import './index.css';
 import { routeTree } from './routeTree.gen';
 
 const router = createRouter({ routeTree });
@@ -20,6 +20,6 @@ if (!rootElement.innerHTML) {
   root.render(
     <StrictMode>
       <RouterProvider router={router} />
-    </StrictMode>
+    </StrictMode>,
   );
 }

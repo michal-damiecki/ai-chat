@@ -1,4 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router';
+
 import App from '../App';
 
 export const Route = createFileRoute('/')({
@@ -7,7 +8,7 @@ export const Route = createFileRoute('/')({
 
 function Index() {
   return (
-    <div className="w-full h-full flex flex-col">
+    <div className="flex h-full w-full flex-col">
       <App />
     </div>
   );
