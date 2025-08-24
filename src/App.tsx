@@ -39,7 +39,7 @@ function App() {
   }
 
   return (
-    <div className="h-dvh flex bg-gray-50 text-gray-900">
+    <div className="flex-1 flex bg-gray-50 text-gray-900">
       <aside className="hidden md:flex w-64 flex-col border-r bg-white">
         <div className="px-4 py-3 border-b">
           <h1 className="text-lg font-semibold">AI Chat</h1>
