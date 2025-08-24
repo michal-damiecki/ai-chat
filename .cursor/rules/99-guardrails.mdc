@@ -1,0 +1,15 @@
+---
+title: Guardrails
+tags: [guardrails]
+severity: required
+---
+
+# Never
+
+- Remove files outside the task’s scope
+- Install new dependencies or run destructive commands without explicit approval
+- Lower test/lint thresholds
+
+# Always Ask First
+
+- Major refactors, dependency upgrades, public API changes
